@@ -163,8 +163,8 @@ flowchart TD
 
 ## ขั้นตอนที่ 7: การทดสอบและการรับประกันคุณภาพ (Testing & Verification)
 
-มีการสร้างสคริปต์ [test_game.js](file:///c:/Users/admin/Documents/Find-Your-Hat/test_game.js) เพื่อทำการทดสอบเชิงโปรแกรม (Automated Unit & Integration Tests):
-- ✅ **Class Method Test**: ตรวจสอบว่า `constructor`, `moveRight`, `moveLeft`, `moveUp`, `moveDown`, `print` มีอยู่จริงและทำงานได้
+มีการออกแบบการทดสอบเพื่อรับประกันความถูกต้องตามเกณฑ์ (Rubric Verification):
+- ✅ **Class Method Test**: ตรวจสอบว่า `constructor`, `moveRight`, `moveLeft`, `moveUp`, `moveDown`, `print` มีอยู่จริงและทำงานได้ครบถ้วน
 - ✅ **Random Spawn Test**: ตรวจสอบว่าสุ่มทั้ง Holes, Hat, Actor ได้อย่างถูกต้อง และไม่มีตำแหน่งทับซ้อนที่ผิดพลาด
 - ✅ **Movement & Update Map Test**: ตรวจสอบการเดินทั้ง 4 ทิศทาง และตรวจสอบว่ารอยเท้า `*` ถูกอัปเดตลงตารางจริง
 - ✅ **Game Logic Test**: ตรวจสอบข้อความแจ้งเตือนและสถานะ `isGameOver` ทั้ง 3 กรณี (ชนะเจอหมวก, ตกหลุม, ออกนอกขอบ) ครบ 100%
