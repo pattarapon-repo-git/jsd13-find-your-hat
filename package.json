@@ -1,0 +1,15 @@
+{
+  "name": "find-your-hat",
+  "version": "1.0.0",
+  "description": "เกม Find Your Hat พัฒนาด้วย JavaScript ตามเกณฑ์การประเมิน",
+  "main": "main.js",
+  "scripts": {
+    "start": "node main.js"
+  },
+  "dependencies": {
+    "prompt-sync": "^4.2.0"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC"
+}
